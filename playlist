@@ -76,10 +76,7 @@ https://proxy-v.rctiplus.id/live/web/sindonews/index.m3u8
 https://vidio123.mikrofast.web.id/vidio/204/index.mpd
 
 #EXTINF:-1 tvg-id="SCTV.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png" group-title="INDONESIA TV", 07. SCTV 2
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-#EXTVLCOPT:http-referrer=http://www.vidio.com/
-#EXTVLCOPT:http-origin=http://www.vidio.com
-#https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
+http://103.165.207.108:8000/play/a00b/index.m3u8
 
 #======================================================== INDOSIAR ====================================================================
 
