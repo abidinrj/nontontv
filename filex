@@ -1,109 +1,109 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-id="ANTV.id tvg-url="tvg-url="https://bit.ly/IndonesiaEpg" tvg-logo="https://www.an.tv/img/logo-antv.svg" group-title="Indonesia Channels",ANTV
-https://iptv.lancartech.co.id:443/Farhan@90/18062025/01.m3u8
+http://103.165.207.108:8000/play/a004/index.m3u8
 
 #EXTINF:-1 tvg-id="MetroTV.id" group-title="Indonesia Channels" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/54/BN_Channel.png/revision/latest?cb=20230124080830",BN Channel
-hhttps://iptv.lancartech.co.id:443/Farhan@90/18062025/02.m3u8
+http://103.165.207.108:8000/play/a00a/index.m3u8
 
 #EXTINF:-1 tvg-id="BTV.id" group-title="Indonesia Channels" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_103.png",BTV
-https://iptv.lancartech.co.id:443/Farhan@90/18062025/03.m3u8
+http://103.165.207.108:8000/play/a00b/index.m3u8
 
 #EXTINF:-1 tvg-id="CNBCIndonesia.id" tvg-logo="https://cdn.cnbcindonesia.com/cnbc/images/logo/2026/favicon.png?v=7.0.6",CNBC Indonesia
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/04.m3u8
+http://103.165.207.108:8000/play/a00c/index.m3u8
 
 #EXTINF:-1 tvg-id="CNNIndonesia.id" tvg-logo="https://cdn.cnnindonesia.com/cnnid/images/logo_cnn_fav.png?v=12.6.0" group-title="Indonesia Channels",CNN Indonesia
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/05.m3u8
+http://103.165.207.108:8000/play/a00d/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 6
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/06.m3u8
+http://103.165.207.108:8000/play/a00e/index.m3u8
 
 #EXTINF:-1 tvg-id="GarudaTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/qtIYvE-mjwMPwd-VUxilo2gFiAI=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/18162/b4bea2.png" group-title="Indonesia Channels",Garuda TV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/07.m3u8
+http://103.165.207.108:8000/play/a00f/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 8
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/08.m3u8
+http://103.165.207.108:8000/play/a00g/index.m3u8
 
 #EXTINF:-1 tvg-id="GTV.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/GTV.png" group-title="Indonesia Channels",GTV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/09.m3u8
+http://103.165.207.108:8000/play/a00h/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 10
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/10.m3u8
+http://103.165.207.108:8000/play/a00i/index.m3u8
 
 #EXTINF:-1 tvg-id="Indosiar - [Channel 78].id" tvg-name="Indosiar" tvg-logo="https://www.indosiar.com/assets/favicon.png" group-title="Indonesia Channels",Indosiar
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/11.m3u8
+http://103.165.207.108:8000/play/a00j/index.m3u8
 
 #EXTINF:-1 group-title="Indonesia Channels" tvg-id="iNews.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/iNews.png",iNews
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/12.m3u8
+http://103.165.207.108:8000/play/a00k/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 13
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/13.m3u8
+http://103.165.207.108:8000/play/a00l/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 14
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/14.m3u8
+http://103.165.207.108:8000/play/a00m/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 15
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/15.m3u8
+http://103.165.207.108:8000/play/a00n/index.m3u8
 
 #EXTINF:-1 tvg-id="KompasTV.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_106.png" group-title="Indonesia Channels",Kompas TV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/16.m3u8
+http://103.165.207.108:8000/play/a00o/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 17
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/17.m3u8
+http://103.165.207.108:8000/play/a00p/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.lyngsat.com/logo/tv/mm/magna-channel-id.png" group-title="Indonesia Channels",Magna TV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/18.m3u8
+http://103.165.207.108:8000/play/a00q/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 19
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/19.m3u8
+http://103.165.207.108:8000/play/a00r/index.m3u8
 
 #EXTINF:-1 group-title="Indonesia Channels" tvg-logo="https://object-streamo.emonaja.com/img/mentaritv.png",Mentari TV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/20.m3u8
+http://103.165.207.108:8000/play/a00s/index.m3u8
 
 #EXTINF:-1 tvg-id="MetroTV.id" group-title="Indonesia Channels" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_107.png",Metro TV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/21.m3u8
+http://103.165.207.108:8000/play/a00t/index.m3u8
 
 #EXTINF:-1 tvg-id="MNCTV.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/MNCTV.png" group-title="Indonesia Channels",MNC TV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/22.m3u8
+http://103.165.207.108:8000/play/a00u/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://object-streamo.emonaja.com/img/moji.png" group-title="Indonesia Channels", MOJI
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/23.m3u8
+http://103.165.207.108:8000/play/a00v/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 24
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/24.m3u8
+http://103.165.207.108:8000/play/a00w/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 25
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/25.m3u8
+http://103.165.207.108:8000/play/a00x/index.m3u8
 
 #EXTINF:-1 tvg-id="RCTI.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/RCTI.png" group-title="Indonesia Channels",RCTI
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/26.m3u8
+http://103.165.207.108:8000/play/a00y/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.republika.co.id/files/republikatv/images/reptv-logo.png" group-title="Indonesia Channels" ,Republika TV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/27.m3u8
+http://103.165.207.108:8000/play/a00z/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://rodja.tv/site/wp-content/uploads/2023/02/cropped-logo-RodjaTV-300x87.png" group-title="Indonesia Channels",RodjaTV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/28.m3u8
+http://103.165.207.108:8000/play/a001/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.rtv.co.id/img/rtv.png" group-title="Indonesia Channels" ,rtv 
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/29.m3u8
+http://103.165.207.108:8000/play/a002/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.sctv.co.id/_nuxt/img/site-logo.43a458b.png" group-title="Indonesia Channels" ,SCTV 
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/30.m3u8
+http://103.165.207.108:8000/play/a003/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 31
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/31.m3u8
+http://103.165.207.108:8000/play/a005/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.smiletv.co.id/gallery_gen/e825e3ba70b9051ad40800263ff3f983_fit.png" group-title="Indonesia Channels" ,Smile TV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/32.m3u8
+http://103.165.207.108:8000/play/a006/index.m3u8
 
 #EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://www.transtv.co.id/themes/v25.7/src/assets/logo/01-t7.png" group-title="Indonesia Channels",Trans7
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/33.m3u8
+http://103.165.207.108:8000/play/a007/index.m3u8
 
 #EXTINF:-1 tvg-id="TransTV.id" tvg-logo="https://www.transtv.co.id/themes/v25.7/src/assets/logo/01-ttv.png" group-title="Indonesia Channels",TransTV
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/34.m3u8
+http://103.165.207.108:8000/play/a008/index.m3u8
 
 #EXTINF:-1 tvg-id="lancartech.co.id" tvg-logo="https://client.lancartech.co.id/logo.png" group-title="Indonesia Channels", test 35
-https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/35.m3u8
+http://103.165.207.108:8000/play/a009/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/tvone.png" group-title="Indonesia Channels" ,TV One
 https://iptv.lancartech.co.id:443/Wawan007/Wawan1234/36.m3u8
