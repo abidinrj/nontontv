@@ -121,9 +121,7 @@ https://dsgtq5sngxkde.cloudfront.net/mentaritv/index.m3u8
 https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w26855752598_b744100_sleng.m3u8
 
 #EXTINF:-1 tvg-id="TransTV.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png" group-title="INDONESIA TV", 04. TRANS TV 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/transtv/index.m3u8
+http://103.165.207.108:8000/play/a008/index.m3u8
 
 #======================================================== TRANS7 ====================================================================
 
@@ -143,10 +141,7 @@ http://103.165.207.108:8000/play/a009/index.m3u8
 https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/antv.png" group-title="INDONESIA TV", 02. ANTV 2
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-#EXTVLCOPT:http-referrer=http://www.vidio.com/
-#EXTVLCOPT:http-origin=http://www.vidio.com
-#https://nextgenz.my.id/event/pidio/play.mpd?id=782&type=dash
+http://103.165.207.108:8000/play/a004/index.m3u8
 
 #======================================================== RTV ====================================================================
 
