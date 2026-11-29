@@ -133,9 +133,7 @@ https://dsgtq5sngxkde.cloudfront.net/transtv/index.m3u8
 https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
 
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg" group-title="INDONESIA TV", 10. TRANS 7 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/trans7/index.m3u8
+http://103.165.207.108:8000/play/a009/index.m3u8
 
 #======================================================== ANTV ====================================================================
 
@@ -703,11 +701,7 @@ http://stream.mcquack.net/380/index.m3u8
                              >>> SPORTS
 //========================================================================
 #EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_310.png" group-title="Sports",beIN Sports 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=123
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
+http://103.165.207.108:8000/play/a012/index.m3u8
 
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN Sports 1 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/0df06bc563f4f3bf615dc3ea7e55fb8c.png" group-title="Sports",BEIN Sports 1 HD
 #KODIPROP:inputstream=inputstream.adaptive
