@@ -12,13 +12,11 @@
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://rctiplus123.mikrofast.my.id/rctiplus/rcti/redirect.m3u8
+#https://rctiplus123.mikrofast.my.id/rctiplus/rcti/redirect.m3u8
 https://rplus.inisemar.my.id/rcti.m3u8
 
 #EXTINF:-1 tvg-id="RCTI.id" tvg-name="RCTI" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png" group-title="INDONESIA TV", 06. RCTI 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
+http://103.165.207.108:8000/play/a00e/index.m3u8
 
 #======================================================== MNCTV ====================================================================
 
@@ -31,8 +29,8 @@ https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_450000=9-mp4a_96000=1.m3u8
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://rctiplus123.mikrofast.my.id/rctiplus/mnctv/redirect.m3u8
-#https://rplus.inisemar.my.id/mnctv.m3u8
+#https://rctiplus123.mikrofast.my.id/rctiplus/mnctv/redirect.m3u8
+https://rplus.inisemar.my.id/mnctv.m3u8
 
 #======================================================== GTV ====================================================================
 
@@ -45,7 +43,8 @@ https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://rctiplus123.mikrofast.my.id/rctiplus/gtv/redirect.m3u8
+#https://rctiplus123.mikrofast.my.id/rctiplus/gtv/redirect.m3u8
+https://rplus.inisemar.my.id/gtv.m3u8
 
 #======================================================== INEWS ====================================================================
 
@@ -57,8 +56,8 @@ https://linier-inews.rctiplus.id/inews-sdi-avc1_450000=11-mp4a_96000=1.m3u8
 #EXTINF:-1 tvg-id="iNews.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png" group-title="INDONESIA TV", 15. INEWS 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://rctiplus123.mikrofast.my.id/rctiplus/inews/redirect.m3u8
-#https://dsgtq5sngxkde.cloudfront.net/inews/index.m3u8
+#https://rctiplus123.mikrofast.my.id/rctiplus/inews/redirect.m3u8
+https://rplus.inisemar.my.id/inews.m3u8
 
 #======================================================== SINDONEWS ====================================================================
 
@@ -88,12 +87,7 @@ http://103.165.207.108:8000/play/a00b/index.m3u8
 https://vidio123.mikrofast.web.id/vidio/205/index.mpd
 
 #EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png" group-title="INDONESIA TV", 03. INDOSIAR 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://sports.inisemar.my.id/ck.php?id=indosiar
-#https://vidsemar.pages.dev/terraluna3/205.mpd
+http://103.165.207.108:8000/play/a00c/index.m3u8
 
 #======================================================== MOJI ====================================================================
 
