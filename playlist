@@ -40,11 +40,7 @@ https://rplus.inisemar.my.id/mnctv.m3u8
 https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
 
 #EXTINF:-1 tvg-id="GTV.id" tvg-name="GTV" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/gtv.png" group-title="INDONESIA TV", 08. GTV 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#https://rctiplus123.mikrofast.my.id/rctiplus/gtv/redirect.m3u8
-https://rplus.inisemar.my.id/gtv.m3u8
+http://103.165.207.108:8000/play/a00f/index.m3u8
 
 #======================================================== INEWS ====================================================================
 
