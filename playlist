@@ -81,7 +81,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h0217/02.m3u8
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=http://tvratu.my.id/nissa/index.mpd?id=204.drm
-http://tvratu.my.id/nissa/index.mpd?id=204&type=dash
+#http://tvratu.my.id/nissa/index.mpd?id=204&type=dash
 
 #======================================================== INDOSIAR ====================================================================
 
@@ -95,7 +95,7 @@ http://tvratu.my.id/nissa/index.mpd?id=204&type=dash
 https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8
 
 #EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png" group-title="INDONESIA TV", INDOSIAR 2
-http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34327
+#http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34327
 
 #======================================================== TRANSTV ====================================================================
 
@@ -125,7 +125,7 @@ http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34325
 https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/antv.png" group-title="INDONESIA TV", ANTV 2
-http://013tv.com:8080/F24657/f44540b5/165072
+#http://013tv.com:8080/F24657/f44540b5/165072
 
 #======================================================== RTV ====================================================================
 
@@ -187,7 +187,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h207/02.m3u8
 
 #EXTINF:-1 tvg-id="MOJI.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/moji.jpg" group-title="INDONESIA TV", MOJI TV DNS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
+#https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
 
 
 #======================================================== MENTARI ====================================================================
