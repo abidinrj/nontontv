@@ -101,10 +101,10 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8
 #EXTINF:-1 tvg-id="TransTV.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png" group-title="INDONESIA TV", TRANS TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://20.detik.com/ 
-https://video.detik.com/transtv-sec/smil:transtv.smil/chunklist_w1693563492_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTg1NDcxOTM0ODAmd293emF0b2tlbmhhc2g9RHNTUE1FX0FIQ0FRdGlxb1N3MzlyT2hfZ3RrdjB0aVc1MGRZVGF4RlNRTT0=.m3u8
+https://cdnjktbpid02.transvision.co.id/riutx01-66c5bb084cce1dc9e7a45aeaf52bf242/dashc/trans-tv/manifest.mpd
 
-#EXTINF:-1 tvg-id="TransTV.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png" group-title="INDONESIA TV", TRANS TV 2
-#http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34324
+#EXTINF:-1 tvg-id="TransTV.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png" group-title="INDONESIA TV", TRANS TV
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34324
 
 #======================================================== TRANS7 ====================================================================
 
