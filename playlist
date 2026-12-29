@@ -379,7 +379,7 @@ http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8
 
 #======================================================== MIC TV ====================================================================
 
-#EXTINF:-1 tvg-id="MusicInformationChannel.id@SD", group-title="INDONESIA TV", Music Information Channel (720p)
+#EXTINF:-1 tvg-id="MusicInformationChannel.id@SD", tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png", group-title="INDONESIA TV", Music Information Channel (720p)
 #EXTVLCOPT:http-referrer=https://mic-indo.com/live
 https://mic.siar.us/mic/live/mic.m3u8
 
