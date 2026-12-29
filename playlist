@@ -104,7 +104,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8
 https://20.detik.com/watch/livestreaming-transtv
 
 #EXTINF:-1 tvg-id="TransTV.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png" group-title="INDONESIA TV", TRANS TV 2
-http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34324
+#http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34324
 
 #======================================================== TRANS7 ====================================================================
 
@@ -114,7 +114,7 @@ http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34324
 https://live.eu-north-1a.cf.dmcdn.net/sec2(PRyoehgNXCK1qebd6wXcbhsqeAjumRCtgoRABlJGozdNyCRhuZzJkYSqEZzq9CwroOQ1aMmMAzAHAZwGe3RO__kAzjhmW7p3dJ0SR4hoaxreuPh2VmfduXwOrEm6Wc3T7VwYqK4rNC8Yj0FmnoXzm8f8ryO2kR6W5XxgV6TBI49B7JUiubxv2RFaUI5nUq1o)/dm/004/3/x8qckyq/d/live-h264-480.m3u8
 
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg" group-title="INDONESIA TV", TRANS 7 2
-http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34325
+#http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34325
 
 #======================================================== ANTV ====================================================================
 
@@ -126,12 +126,12 @@ https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/antv.png" group-title="INDONESIA TV", ANTV 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=userSessionToken=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1aWQiOjM3Mjc4NTksInR5IjoiVVNFUiIsInBjaSI6IjExOTY0MjEwIiwiaHdJZCI6ImVmYzI3YTA0LTc1NWMtNDAyMi1iZWM3LWQ1MjAwYzcyMDFiYyIsImV4cCI6MTc5Njc0Nzk2MSwicG4iOiJNTkMiLCJjaWQiOjM5MDQ4MzR9.iqifxyWoIBDIfpn--niOZiotBcbP-ic5mxeLYr3yCQw
-https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8
+#https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8
 
 #======================================================== RTV ====================================================================
 
 #EXTINF:-1 tvg-id="RTV.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rtv.png" group-title="INDONESIA TV", RTV
-https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
+#https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
 
 #EXTINF:-1 tvg-id="RTV.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rtv.png" group-title="INDONESIA TV", RTV
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -139,7 +139,7 @@ https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0"}
-#https://op-flashcon-digdayahd-1.dens.tv/h/h10/01.m3u8
+https://op-flashcon-digdayahd-1.dens.tv/h/h10/01.m3u8
 
 #======================================================== TVONE ====================================================================
 
