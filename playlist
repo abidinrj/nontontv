@@ -111,7 +111,7 @@ http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34324
 #EXTINF:-1 tvg-id="Trans7.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg" group-title="INDONESIA TV", TRANS 7
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #EXTVLCOPT:http-user-agent=VideoPlayer/4.3.0-WITH_ADS
-#https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
+https://live.eu-north-1a.cf.dmcdn.net/sec2(PRyoehgNXCK1qebd6wXcbhsqeAjumRCtgoRABlJGozdNyCRhuZzJkYSqEZzq9CwroOQ1aMmMAzAHAZwGe3RO__kAzjhmW7p3dJ0SR4hoaxreuPh2VmfduXwOrEm6Wc3T7VwYqK4rNC8Yj0FmnoXzm8f8ryO2kR6W5XxgV6TBI49B7JUiubxv2RFaUI5nUq1o)/dm/004/3/x8qckyq/d/live-h264-480.m3u8
 
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg" group-title="INDONESIA TV", TRANS 7 2
 http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34325
