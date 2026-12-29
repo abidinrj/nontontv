@@ -106,9 +106,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=6
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/master/drm.php?id=6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=6
+https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=6
 
 #EXTINF:-1 tvg-id="TransTV.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png" group-title="INDONESIA TV", TRANS TV
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -118,7 +118,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=6&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2IiwiaWQiOiI2IiwiaWF0IjoxNzk4NTUwOTY0LCJuYmYiOjE3OTg1NTA5NjQsImV4cCI6MTc5ODU1NDU2NH0.8xXylpWlTvbVHZjx107pEvu5lZmIIq4LGxyrdbRb8Fc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=6&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2IiwiaWQiOiI2IiwiaWF0IjoxNzk4NTUwOTY0LCJuYmYiOjE3OTg1NTA5NjQsImV4cCI6MTc5ODU1NDU2NH0.8xXylpWlTvbVHZjx107pEvu5lZmIIq4LGxyrdbRb8Fc
+#https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=6&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI2IiwiaWQiOiI2IiwiaWF0IjoxNzk4NTUwOTY0LCJuYmYiOjE3OTg1NTA5NjQsImV4cCI6MTc5ODU1NDU2NH0.8xXylpWlTvbVHZjx107pEvu5lZmIIq4LGxyrdbRb8Fc
 
 #======================================================== TRANS7 ====================================================================
 
@@ -128,9 +128,9 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=6&token=eyJ0eX
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=7
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/master/drm.php?id=7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=7
+https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=7
 
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg" group-title="INDONESIA TV", TRANS 7
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -140,7 +140,7 @@ https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=6&token=eyJ0eX
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/v2/drmbandel.php?id=7&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3IiwiaWQiOiI3IiwiaWF0IjoxNzk4NTUwOTY0LCJuYmYiOjE3OTg1NTA5NjQsImV4cCI6MTc5ODU1NDU2NH0.sncrElFsarfBWRJXyDsnXs5cpSoJFDIudtKzo0wXEM4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=7&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3IiwiaWQiOiI3IiwiaWF0IjoxNzk4NTUwOTY0LCJuYmYiOjE3OTg1NTA5NjQsImV4cCI6MTc5ODU1NDU2NH0.sncrElFsarfBWRJXyDsnXs5cpSoJFDIudtKzo0wXEM4
+#https://bandeltv.xyz/sc1980/2025/Kvision/v2/mpdbandel.php/.mpd?id=7&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2JhbmRlbHR2Lnh5eiIsImF1ZCI6Imt2aXNpb24iLCJzdWIiOiI3IiwiaWQiOiI3IiwiaWF0IjoxNzk4NTUwOTY0LCJuYmYiOjE3OTg1NTA5NjQsImV4cCI6MTc5ODU1NDU2NH0.sncrElFsarfBWRJXyDsnXs5cpSoJFDIudtKzo0wXEM4
 
 #======================================================== ANTV ====================================================================
 
