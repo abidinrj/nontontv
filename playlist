@@ -182,14 +182,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h207/02.m3u8
 
 
 #EXTINF:-1 tvg-id="MentariTV.id" group-title="INDONESIA TV" tvg-name="Mentari TV" tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mentari.png", MENTARI TV
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/master/drm.php?id=20
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=20
+http://013tv.com:8080/fungold2023/JqPBmcjWs7DMS4aYz6xbkV/298546
 
 
 #======================================================== CNN ====================================================================
