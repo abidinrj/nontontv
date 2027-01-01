@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MPD xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:mpeg:dash:schema:mpd:2011" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-DASH_schema_files/DASH-MPD.xsd" id="201" type="dynamic" publishTime="2027-01-01T13:41:56+00:00" minimumUpdatePeriod="PT2S" availabilityStartTime="2026-10-23T04:51:55.661000+00:00" minBufferTime="PT10S" suggestedPresentationDelay="PT20.000S" timeShiftBufferDepth="PT58.500S" profiles="urn:mpeg:dash:profile:isoff-live:2011">
+  <Period start="PT0.000S" id="1">
+    <AdaptationSet id="1485523442" mimeType="video/mp4" segmentAlignment="true" startWithSAP="1" subsegmentAlignment="true" subsegmentStartsWithSAP="1" bitstreamSwitching="true">
+      <Representation id="1" width="426" height="240" frameRate="25/1" bandwidth="299968" codecs="avc1.640015">
+        <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc"/>
+        <ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"/>
+        <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" value="MSPR 2.0"/>
+        <SegmentTemplate timescale="25000" media="index_video_17_0_$Number$.mp4?m=1795780517" initialization="index_video_17_0_init.mp4?m=1795780517" startNumber="23207494">
+          <SegmentTimeline>
+            <S t="151993550000" d="100000" r="14"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="2" width="640" height="360" frameRate="25/1" bandwidth="499968" codecs="avc1.64001E">
+        <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc"/>
+        <ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"/>
+        <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" value="MSPR 2.0"/>
+        <SegmentTemplate timescale="25000" media="index_video_11_0_$Number$.mp4?m=1795780517" initialization="index_video_11_0_init.mp4?m=1795780517" startNumber="23207494">
+          <SegmentTimeline>
+            <S t="151993550000" d="100000" r="14"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="3" width="854" height="480" frameRate="25/1" bandwidth="1000000" codecs="avc1.64001E">
+        <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc"/>
+        <ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"/>
+        <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" value="MSPR 2.0"/>
+        <SegmentTemplate timescale="25000" media="index_video_13_0_$Number$.mp4?m=1795780517" initialization="index_video_13_0_init.mp4?m=1795780517" startNumber="23207494">
+          <SegmentTimeline>
+            <S t="151993550000" d="100000" r="14"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="4" width="1280" height="720" frameRate="25/1" bandwidth="2499968" codecs="avc1.64001F">
+        <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc"/>
+        <ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"/>
+        <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" value="MSPR 2.0"/>
+        <SegmentTemplate timescale="25000" media="index_video_15_0_$Number$.mp4?m=1795780517" initialization="index_video_15_0_init.mp4?m=1795780517" startNumber="23207494">
+          <SegmentTimeline>
+            <S t="151993550000" d="100000" r="14"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+    </AdaptationSet>
+    <AdaptationSet id="1336605485" mimeType="audio/mp4" segmentAlignment="true" startWithSAP="1" bitstreamSwitching="true">
+      <Representation id="5" bandwidth="66338" audioSamplingRate="48000" codecs="mp4a.40.2">
+        <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+        <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc"/>
+        <ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"/>
+        <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" value="MSPR 2.0"/>
+        <SegmentTemplate timescale="48000" media="index_audio_18_0_$Number$.mp4?m=1795780517" initialization="index_audio_18_0_init.mp4?m=1795780517" startNumber="23207494">
+          <SegmentTimeline>
+            <S t="291827616704" d="191488"/>
+            <S t="291827808192" d="192512"/>
+            <S t="291828000704" d="191488"/>
+            <S t="291828192192" d="192512"/>
+            <S t="291828384704" d="191488"/>
+            <S t="291828576192" d="192512"/>
+            <S t="291828768704" d="191488"/>
+            <S t="291828960192" d="192512"/>
+            <S t="291829152704" d="191488"/>
+            <S t="291829344192" d="192512"/>
+            <S t="291829536704" d="191488"/>
+            <S t="291829728192" d="192512"/>
+            <S t="291829920704" d="191488"/>
+            <S t="291830112192" d="192512"/>
+            <S t="291830304704" d="191488"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="6" bandwidth="97262" audioSamplingRate="48000" codecs="mp4a.40.2">
+        <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+        <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc"/>
+        <ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"/>
+        <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" value="MSPR 2.0"/>
+        <SegmentTemplate timescale="48000" media="index_audio_12_0_$Number$.mp4?m=1795780517" initialization="index_audio_12_0_init.mp4?m=1795780517" startNumber="23207494">
+          <SegmentTimeline>
+            <S t="291827616704" d="191488"/>
+            <S t="291827808192" d="192512"/>
+            <S t="291828000704" d="191488"/>
+            <S t="291828192192" d="192512"/>
+            <S t="291828384704" d="191488"/>
+            <S t="291828576192" d="192512"/>
+            <S t="291828768704" d="191488"/>
+            <S t="291828960192" d="192512"/>
+            <S t="291829152704" d="191488"/>
+            <S t="291829344192" d="192512"/>
+            <S t="291829536704" d="191488"/>
+            <S t="291829728192" d="192512"/>
+            <S t="291829920704" d="191488"/>
+            <S t="291830112192" d="192512"/>
+            <S t="291830304704" d="191488"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="7" bandwidth="97262" audioSamplingRate="48000" codecs="mp4a.40.2">
+        <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+        <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc"/>
+        <ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"/>
+        <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" value="MSPR 2.0"/>
+        <SegmentTemplate timescale="48000" media="index_audio_14_0_$Number$.mp4?m=1795780517" initialization="index_audio_14_0_init.mp4?m=1795780517" startNumber="23207494">
+          <SegmentTimeline>
+            <S t="291827616704" d="191488"/>
+            <S t="291827808192" d="192512"/>
+            <S t="291828000704" d="191488"/>
+            <S t="291828192192" d="192512"/>
+            <S t="291828384704" d="191488"/>
+            <S t="291828576192" d="192512"/>
+            <S t="291828768704" d="191488"/>
+            <S t="291828960192" d="192512"/>
+            <S t="291829152704" d="191488"/>
+            <S t="291829344192" d="192512"/>
+            <S t="291829536704" d="191488"/>
+            <S t="291829728192" d="192512"/>
+            <S t="291829920704" d="191488"/>
+            <S t="291830112192" d="192512"/>
+            <S t="291830304704" d="191488"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="8" bandwidth="97262" audioSamplingRate="48000" codecs="mp4a.40.2">
+        <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+        <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc"/>
+        <ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"/>
+        <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" value="MSPR 2.0"/>
+        <SegmentTemplate timescale="48000" media="index_audio_16_0_$Number$.mp4?m=1795780517" initialization="index_audio_16_0_init.mp4?m=1795780517" startNumber="23207494">
+          <SegmentTimeline>
+            <S t="291827616704" d="191488"/>
+            <S t="291827808192" d="192512"/>
+            <S t="291828000704" d="191488"/>
+            <S t="291828192192" d="192512"/>
+            <S t="291828384704" d="191488"/>
+            <S t="291828576192" d="192512"/>
+            <S t="291828768704" d="191488"/>
+            <S t="291828960192" d="192512"/>
+            <S t="291829152704" d="191488"/>
+            <S t="291829344192" d="192512"/>
+            <S t="291829536704" d="191488"/>
+            <S t="291829728192" d="192512"/>
+            <S t="291829920704" d="191488"/>
+            <S t="291830112192" d="192512"/>
+            <S t="291830304704" d="191488"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+    </AdaptationSet>
+    <SupplementalProperty schemeIdUri="urn:scte:dash:utc-time" value="2026-10-23T04:51:54.764Z"/>
+  </Period>
+</MPD>
