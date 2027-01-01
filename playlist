@@ -189,7 +189,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h207/02.m3u8
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/master/drm.php?id=20
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=20
+#https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=20
 
 
 #======================================================== CNN ====================================================================
@@ -220,7 +220,7 @@ https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=20
 #EXTINF:-1 tvg-name="VTV " tvg-logo="https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/vtv.jpeg" tvg-id="VTV.id" group-title="INDONESIA TV", VTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/vtv/index.m3u8
+#https://dsgtq5sngxkde.cloudfront.net/vtv/index.m3u8
 
 
 #======================================================== BERITA SATU ====================================================================
