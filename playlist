@@ -604,6 +604,21 @@ https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=7dc3abc5027b234af5af237d9ba1fb16:2542140d96078c87eca2a2b2fd7529aa
 https://otte.live.fly.ww.aiv-cdn.net/sin-nitro/live/clients/dash/enc/dxhd2i96mn/out/v1/c622abb40a8143d08135f5d8a5fccdc9/cenc.mpd?encoding=segmentBase
 
+#EXTINF:-1 tvg-id="19" tvg-name="HBO" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_xgdr0qbd/landscape_carousel_hdpi.webp" group-title="Premium Movies",HBO
+https://thunderbolt.web.id/live/gratis/123/19.m3u8
+
+#EXTINF:-1 tvg-id="41" tvg-name="HBO FAMILIY" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_qqui53si/landscape_carousel_hdpi.webp" group-title="Premium Movies",HBO FAMILIY
+https://thunderbolt.web.id/live/gratis/123/41.m3u8
+
+#EXTINF:-1 tvg-id="42" tvg-name="HBO HITS" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_k7eh4erk/landscape_carousel_hdpi.webp" group-title="Premium Movies",HBO HITS
+https://thunderbolt.web.id/live/gratis/123/42.m3u8
+
+#EXTINF:-1 tvg-id="43" tvg-name="HBO SIGNATURE" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_s6bo567h/landscape_carousel_hdpi.webp" group-title="Premium Movies",HBO SIGNATURE
+https://thunderbolt.web.id/live/gratis/123/43.m3u8
+
+#EXTINF:-1 tvg-id="44" tvg-name="CINEMAX" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_7vx2webw/landscape_carousel_hdpi.webp" group-title="Premium Movies",CINEMAX
+https://thunderbolt.web.id/live/gratis/123/44.m3u8
+
 
 //========================================================================
                              >>> SPORTS
