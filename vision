@@ -13,7 +13,7 @@ https://ayo.maling.pl/V/vision/id=1.cok.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://www.visionplus.id&referer=https://www.visionplus.id/&user-agent=Vision+/11.3.7 (4.2407240952) Vision+ (Linux;Android 11) ExoPlayerLib/2.19.1
-#KODIPROP:inputstream.adaptive.license_key=https://ayo.maling.pl/V/vision/id=2.play
+#KODIPROP:inputstream.adaptive.license_key=https://github.com/abidinrj/nontontv/blob/main/index.mpd?id=2&type=license
 https://d2xz2v5wuvgur6.cloudfront.net/out/v1/d6b026ad50f14b7f9af5ddd5450007d4/index.mpd
 https://ayo.maling.pl/V/vision/id=2.cok.mpd
 
