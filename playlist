@@ -605,19 +605,34 @@ https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd
 https://otte.live.fly.ww.aiv-cdn.net/sin-nitro/live/clients/dash/enc/dxhd2i96mn/out/v1/c622abb40a8143d08135f5d8a5fccdc9/cenc.mpd?encoding=segmentBase
 
 #EXTINF:-1 tvg-id="19" tvg-name="HBO" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_xgdr0qbd/landscape_carousel_hdpi.webp" group-title="Premium Movies",HBO
-https://thunderbolt.web.id/live/gratis/123/19.m3u8
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 
-#EXTINF:-1 tvg-id="41" tvg-name="HBO FAMILIY" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_qqui53si/landscape_carousel_hdpi.webp" group-title="Premium Movies",HBO FAMILIY
-https://thunderbolt.web.id/live/gratis/123/41.m3u8
+#EXTINF:-1 tvg-id="SonyMax.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="Premium Movies",Sony Max
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 
-#EXTINF:-1 tvg-id="42" tvg-name="HBO HITS" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_k7eh4erk/landscape_carousel_hdpi.webp" group-title="Premium Movies",HBO HITS
-https://thunderbolt.web.id/live/gratis/123/42.m3u8
+#EXTINF:-1 tvg-id="AneflixLive.us@HD" tvg-logo="https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png" http-referrer="https://vaughn.live/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36" group-title="Premium Movies",Aneflix Live
+#EXTVLCOPT:http-referrer=https://vaughn.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36
+https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 
-#EXTINF:-1 tvg-id="43" tvg-name="HBO SIGNATURE" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_s6bo567h/landscape_carousel_hdpi.webp" group-title="Premium Movies",HBO SIGNATURE
-https://thunderbolt.web.id/live/gratis/123/43.m3u8
+#EXTINF:-1 tvg-id="Maxcine.us@HD" tvg-logo="https://gia.tv/streams/pptv/208138.png" group-title="Premium Movies",Maxcine
+https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
 
-#EXTINF:-1 tvg-id="44" tvg-name="CINEMAX" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_7vx2webw/landscape_carousel_hdpi.webp" group-title="Premium Movies",CINEMAX
-https://thunderbolt.web.id/live/gratis/123/44.m3u8
+#EXTINF:-1 tvg-id="ParamountNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" group-title="Premium Movies",Paramount Network
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-id="HallmarkMoviesMore.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png" group-title="Premium Movies",Hallmark Movies & More
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+
+#EXTINF:-1 tvg-id="EBSCinema.us@SD" tvg-logo="https://i.imgur.com/fewPTFE.png" group-title="Premium Movies",EBS Cinema
+https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8
+
+#EXTINF:-1 tvg-id="CinemaxHits.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png" group-title="Premium Movies",Cinemax Hits
+http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+
+#EXTINF:-1 tvg-id="Cinemax.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Premium Movies",Cinemax us
+http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+
 
 
 //========================================================================
