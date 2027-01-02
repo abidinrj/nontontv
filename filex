@@ -1,2 +1,78 @@
-#EXTINF:-1 tvg-id="" tvg-url="https://tv.sinpo.id/" tvg-logo="https://thumbor.prod.vidiocdn.com/wZs8Xxf9gMUStqOa3fM3rznnDWM=/640x198/filters:quality(70)/vidio-web-prod-user/uploads/user/cover/187019218/ProfileBannerSinPoTV-a703fecf7ac03ff6.png",SIN PO TV 1
-https://video.detik.com/transtv-sec/smil:transtv.smil/chunklist_w875875563_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTg4MjAyNzE0NjMmd293emF0b2tlbmhhc2g9aW81eEthcVdBTEFjamtmeHhlM29zSUtfcHAxbHl1ZG9iQng0bmctNS1lUT0=.m3u8
+#EXTINF:-1 xui-id="1" tvg-id="" tvg-name="TRANS 7" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__41YjYRYl1Rgg7w_Hjqds7.png" group-title="LOKAL ID HD",TRANS 7
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4jaqS3axySyMBf0PlhCzcRY/m3u8
+#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-EALYMZlvZ0UkpKiRj079h.png" group-title="LOKAL ID HD",TRANS TV
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4vxAeqE8J4e1rksUVG4q3Ic/m3u8
+#EXTINF:-1 xui-id="3" tvg-id="" tvg-name="INDOSIAR" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-phjaE0bkXev_5r5JXMb8X.png" group-title="LOKAL ID HD",INDOSIAR
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4tvU9DgkJZwbob7tWGGp3Yw/m3u8
+#EXTINF:-1 xui-id="4" tvg-id="" tvg-name="SCTV" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-4KMZzWvWuJmtUXX_Pykft.png" group-title="LOKAL ID HD",SCTV
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4izsFetr6v3TqMkLzxelK3Y/m3u8
+#EXTINF:-1 xui-id="5" tvg-id="" tvg-name="RCTI" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__fdkYCzWlCl3ZXPmfrnH6P.png" group-title="LOKAL ID HD",RCTI
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4sLkXrLnuXyvd2DCk6QHO2M/m3u8
+#EXTINF:-1 xui-id="6" tvg-id="" tvg-name="MNC TV" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_9v9MWDJyTNnNeOTP4Dh-72.png" group-title="LOKAL ID HD",MNC TV
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4ppWr_bhmveIIdZjaQF6MIQ/m3u8
+#EXTINF:-1 xui-id="7" tvg-id="" tvg-name="GTV" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-_W8ecdRUSHxYbxtdS7gSd.png" group-title="LOKAL ID HD",GTV
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4jvfyFJDSrfrQKQT26Adlwg/m3u8
+#EXTINF:-1 xui-id="8" tvg-id="" tvg-name="iNEWS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_8FUWejrZ49wRlp4xJQJfeI.png" group-title="LOKAL ID HD",iNEWS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4nJa_0GbfUiV7eEgvZqjomU/m3u8
+#EXTINF:-1 xui-id="9" tvg-id="ANTV" tvg-name="ANTV" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_8WU9jCdVnmlafq6fxtKhIP.png" group-title="LOKAL ID HD",ANTV
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4ugFxErkDh3vBBm_6omiZtc/m3u8
+#EXTINF:-1 xui-id="10" tvg-id="" tvg-name="TV ONE" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_92MGjTjupGNOsPUiN2rLYF.png" group-title="LOKAL ID HD",TV ONE
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4rOc9CrxSNEfh9NPDVt5ck8/m3u8
+#EXTINF:-1 xui-id="11" tvg-id="" tvg-name="MDTV" tvg-logo="https://spmid.net:443/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEim9slaTxRX3y_G4ZmIjZmczXPIavISRhWSZwlVT26TrgkMllD6GZriwEjKgLA4GFc.png" group-title="LOKAL ID HD",MDTV
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4g6Cz-2F6vhszXsxpISUoXM/m3u8
+#EXTINF:-1 xui-id="12" tvg-id="" tvg-name="METRO TV" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_9GLMwPPwqUugDAUiwa6-mm.png" group-title="LOKAL ID HD",METRO TV
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4tpe-QMcCbAC8xXMuibp0KU/m3u8
+#EXTINF:-1 xui-id="13" tvg-id="" tvg-name="KOMPAS TV" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_9mo5Y9Ej8B1PbkVn2qUBu4.png" group-title="LOKAL ID HD",KOMPAS TV
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4uAVfVDX-mMsARfpXkESaC0/m3u8
+#EXTINF:-1 xui-id="14" tvg-id="" tvg-name="RTV" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__5KekXvtVqsPZknC4JAgkt.png" group-title="LOKAL ID HD",RTV
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4kCuhJuKZxcEy8oP1E19KVo/m3u8
+#EXTINF:-1 xui-id="15" tvg-id="" tvg-name="TVRI" tvg-logo="https://spmid.net:443/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEhRGwelHrxkrzb8gYavbeoZRYIDwh87i28zk4BQfdpm0WM4Z8NgMbTDbrVE7No9nFg.png" group-title="LOKAL ID HD",TVRI
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4pnMi4qT2RDocPwLqs3mOCo/m3u8
+#EXTINF:-1 xui-id="16" tvg-id="" tvg-name="BERITA SATU" tvg-logo="https://spmid.net:443/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEh5sQJoNPsr9gTPlYLFOfcTVVQMVxPFi7kucOXu4jG6sturvwL1o2ZGL8WCYZqKXgs.png" group-title="LOKAL ID HD",BERITA SATU
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4qNQwLt_g8lRDN4LavvZ0Wk/m3u8
+#EXTINF:-1 xui-id="2661" tvg-id="" tvg-name="TRANS 7 NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__41YjYRYl1Rgg7w_Hjqds7.png" group-title="LOKAL NS",TRANS 7 NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4ghCoVXEC5fqGMpanTsGtlXiszni-nd1Ml4e2RWxW6pV/m3u8
+#EXTINF:-1 xui-id="2662" tvg-id="" tvg-name="TRANS TV NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-EALYMZlvZ0UkpKiRj079h.png" group-title="LOKAL NS",TRANS TV NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4uvQYl6NW-d5eFmJVPtM_65ve7_moMUj2FBS-0vByJ86/m3u8
+#EXTINF:-1 xui-id="2663" tvg-id="" tvg-name="INDOSIAR NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-phjaE0bkXev_5r5JXMb8X.png" group-title="LOKAL NS",INDOSIAR NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4ulTIrdvIyEvO2o1unRwShmXZULU5IGORr6VdvMtk8VK/m3u8
+#EXTINF:-1 xui-id="2664" tvg-id="" tvg-name="SCTV NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-4KMZzWvWuJmtUXX_Pykft.png" group-title="LOKAL NS",SCTV NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4jE2oR-H5f3GmvJV3a7-YRctyyO7DH4qw8vDHtU0CTCj/m3u8
+#EXTINF:-1 xui-id="9507" tvg-id="" tvg-name="RCTI NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__fdkYCzWlCl3ZXPmfrnH6P.png" group-title="LOKAL NS",RCTI NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4mJnec4-AK3ypKWLsilr9NyLebMuBO1md1yXVRqltUHV/m3u8
+#EXTINF:-1 xui-id="2666" tvg-id="" tvg-name="MNC TV NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_9v9MWDJyTNnNeOTP4Dh-72.png" group-title="LOKAL NS",MNC TV NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4qTXfjV0czomUYodF_b_diwC8cu49JyMst8bEtHqmiWN/m3u8
+#EXTINF:-1 xui-id="2667" tvg-id="" tvg-name="GTV NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-_W8ecdRUSHxYbxtdS7gSd.png" group-title="LOKAL NS",GTV NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4gUjiVTYlkCMWC-CUMtlcdCOuv-tYu0-VP0YVLzurqLa/m3u8
+#EXTINF:-1 xui-id="2668" tvg-id="" tvg-name="iNEWS NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_8FUWejrZ49wRlp4xJQJfeI.png" group-title="LOKAL NS",iNEWS NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4rEgGyamCxYzGsbEfo0lQqpHBjDzopoxD4mmZU1BQoNB/m3u8
+#EXTINF:-1 xui-id="2669" tvg-id="" tvg-name="ANTV NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_8WU9jCdVnmlafq6fxtKhIP.png" group-title="LOKAL NS",ANTV NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4t5kJ54pANpuM5RkoGd3eYiHXbAPHLTbUMW94w53yy9C/m3u8
+#EXTINF:-1 xui-id="2670" tvg-id="" tvg-name="TV ONE NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_92MGjTjupGNOsPUiN2rLYF.png" group-title="LOKAL NS",TV ONE NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4qqOWIwrO1tuaHYt4HdRqw5w1iG4Dffjsuy6a0SX_XGy/m3u8
+#EXTINF:-1 xui-id="2671" tvg-id="" tvg-name="MDTV NS" tvg-logo="https://spmid.net:443/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEim9slaTxRX3y_G4ZmIjZmczXPIavISRhWSZwlVT26TrgkMllD6GZriwEjKgLA4GFc.png" group-title="LOKAL NS",MDTV NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4tCeOqncV5UJtcvY9aG3He9AxtBcJs7Z-Weap3u_tAwR/m3u8
+#EXTINF:-1 xui-id="2672" tvg-id="" tvg-name="METRO TV NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_9GLMwPPwqUugDAUiwa6-mm.png" group-title="LOKAL NS",METRO TV NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4mkd4TjEleJIu5yHG0Hmr9EYEkqlEx0_fmc0lKZf1DgP/m3u8
+#EXTINF:-1 xui-id="2673" tvg-id="" tvg-name="KOMPAS TV NS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_9mo5Y9Ej8B1PbkVn2qUBu4.png" group-title="LOKAL NS",KOMPAS TV NS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4q4E4aAIWmsB0qs9x6lWKCqXhJPehzlOIdNuyaCusMV5/m3u8
+#EXTINF:-1 xui-id="17" tvg-id="" tvg-name="HBO" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3qz4y746uJboX6JXtEBlbk31aSIIc4QRx2nGqe-Ar67r.png" group-title="MOVIE",HBO
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4q_QzqDDpib6iIH4CQh0JGk/m3u8
+#EXTINF:-1 xui-id="18" tvg-id="" tvg-name="HBO HITS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3qz4y746uJboX6JXtEBlbk1mG65bm-bnPGLw_6bBwmxJ.png" group-title="MOVIE",HBO HITS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4g8LhZhnSeQ6ODLBTwGwA_4/m3u8
+#EXTINF:-1 xui-id="19" tvg-id="" tvg-name="HBO SIGN" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3qz4y746uJboX6JXtEBlbk17GEew1ydNrFhphLtPF5z-.png" group-title="MOVIE",HBO SIGN
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4okghq8b7IxQyl1atKqxrEs/m3u8
+#EXTINF:-1 xui-id="20" tvg-id="" tvg-name="HBO FAMILY" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3qz4y746uJboX6JXtEBlbk3aNYMUxOQtvIuNXCC5K_z7qHD0zQ9sUSwWE6CAJOkKVg.png" group-title="MOVIE",HBO FAMILY
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4u22OlU2llAp4squXGnLIJM/m3u8
+#EXTINF:-1 xui-id="34" tvg-id="" tvg-name="GALAXY" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3qz4y746uJboX6JXtEBlbk2o2WZeLdxqK_2w862VysHW.png" group-title="MOVIE",GALAXY
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4g9qEOo2U4K5YXfUc2ZdzVQ/m3u8
+#EXTINF:-1 xui-id="35" tvg-id="" tvg-name="GALAXY PREMIUM" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3qz4y746uJboX6JXtEBlbk0HByIxynirPRA0I-5XnKpO6VZFcEkaRag0NsU83L22FQ.png" group-title="MOVIE",GALAXY PREMIUM
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4tXz_e8POTLQnU2kHsS8VEM/m3u8
+#EXTINF:-1 xui-id="37" tvg-id="" tvg-name="HITS" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3qz4y746uJboX6JXtEBlbk0a0oQwZLtoeNP7laaszwEa.png" group-title="MOVIE",HITS
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4oZ_FTf9wGwZ3HxAFmxh1ng/m3u8
+#EXTINF:-1 xui-id="38" tvg-id="" tvg-name="HITS MOVIES" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3qz4y746uJboX6JXtEBlbk2AvCAdPSgnfv6JI-dCn5SNsGLC2pWsUPDAc0-gFQLn2A.png" group-title="MOVIE",HITS MOVIES
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4uIKb5jr_E6ic3jYG-lTvq8/m3u8
+#EXTINF:-1 xui-id="21" tvg-id="" tvg-name="CINEMAX" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3qz4y746uJboX6JXtEBlbk1NnNZSQOKF_jyq59mwA130.png" group-title="MOVIE",CINEMAX
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4k7jfUWSeWjhnf2JANHYtas/m3u8
+#EXTINF:-1 xui-id="23" tvg-id="" tvg-name="FLIK" tvg-logo="https://spmid.net:443/images/JINxDjeXVgNDONUMwYmo3qz4y746uJboX6JXtEBlbk3S14WfbIlNLTOL5O9hIlMQ.png" group-title="MOVIE",FLIK
+https://spmid.net:443/play/GilYnrCW_MM0O4y8RxRw4gAu_myFlqcaIxJZPD2tgbM/m3u8
